@@ -25,7 +25,7 @@ npm run dev  # or npm run build
 ```
 
 ## Run
-Backend: http://localhost:8000
+Backend: http://localhost:8003
 Frontend: http://localhost:3000
 
 ## Endpoints
