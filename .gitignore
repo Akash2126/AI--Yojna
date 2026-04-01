@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.profile
+.pytest_cache/
+
+# Backend data/models
+backend/embeddings.npy
+backend/faiss_index.bin
+backend/__pycache__/
+
+# Frontend
+frontend/build/
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+
+# Logs/outputs
+*.log
+output.txt
+test_output.txt
+cash/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Temp files
+*.tmp
+*.bak
+fix_*.py
+fix*.py
+check*.py
+test*.py except test_api.py in root if needed
+
+# Lockfiles (generate on install)
+package-lock.json
+
+# Environment
+.env

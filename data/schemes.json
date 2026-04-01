@@ -1,0 +1,1443 @@
+[
+  {
+    "id": 1,
+    "scheme_name": "PM Kisan Samman Nidhi",
+    "category": "agriculture",
+    "min_age": 18,
+    "max_age": 80,
+    "income_limit": 200000,
+    "state": "all",
+    "occupation": [
+      "farmer"
+    ],
+    "benefits": "₹6,000 per year in three equal installments of ₹2,000 directly to farmer bank accounts.",
+    "description": "Direct income support scheme for small and marginal farmers owning up to 2 hectares of land.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Records",
+      "Bank Account Details",
+      "Mobile Number"
+    ],
+    "apply_link": "https://pmkisan.gov.in/",
+    "tags": [
+      "farmer",
+      "income support",
+      "agriculture",
+      "direct benefit transfer"
+    ]
+  },
+  {
+    "id": 2,
+    "scheme_name": "PM Mudra Yojana (PMMY)",
+    "category": "entrepreneurship",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 1000000,
+    "state": "all",
+    "occupation": [
+      "entrepreneur",
+      "farmer",
+      "others"
+    ],
+    "benefits": "Loans up to ₹10 lakh for non-farm income-generating activities under three categories: Shishu (up to ₹50,000), Kishor (₹50,000–₹5 lakh), Tarun (₹5–10 lakh).",
+    "description": "Micro Units Development and Refinance Agency scheme providing loans to micro enterprises.",
+    "required_documents": [
+      "Aadhaar Card",
+      "PAN Card",
+      "Business Plan",
+      "Bank Statements"
+    ],
+    "apply_link": "https://www.mudra.org.in/",
+    "tags": [
+      "entrepreneur",
+      "small business",
+      "loan",
+      "micro finance"
+    ]
+  },
+  {
+    "id": 3,
+    "scheme_name": "National Scholarship Portal (NSP)",
+    "category": "education",
+    "min_age": 14,
+    "max_age": 30,
+    "income_limit": 250000,
+    "state": "all",
+    "occupation": [
+      "student"
+    ],
+    "benefits": "Scholarships ranging from ₹1,000 to ₹20,000 per annum depending on the level of study and category.",
+    "description": "Central portal for scholarships for meritorious students from economically weaker sections.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Caste Certificate (if applicable)",
+      "Mark Sheets",
+      "Bank Account"
+    ],
+    "apply_link": "https://scholarships.gov.in/",
+    "tags": [
+      "student",
+      "education",
+      "scholarship",
+      "minority"
+    ]
+  },
+  {
+    "id": 4,
+    "scheme_name": "Pradhan Mantri Awas Yojana (PMAY)",
+    "category": "housing",
+    "min_age": 18,
+    "max_age": 70,
+    "income_limit": 1800000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Interest subsidy of 3–6.5% on home loans, subsidy of ₹1.5 lakh for rural beneficiaries.",
+    "description": "Housing for all scheme providing affordable housing to urban and rural poor.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Property Documents",
+      "Bank Account"
+    ],
+    "apply_link": "https://pmaymis.gov.in/",
+    "tags": [
+      "housing",
+      "home loan",
+      "subsidy",
+      "urban",
+      "rural"
+    ]
+  },
+  {
+    "id": 5,
+    "scheme_name": "Ayushman Bharat PM-JAY",
+    "category": "health",
+    "min_age": 0,
+    "max_age": 100,
+    "income_limit": 300000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Health coverage of ₹5 lakh per family per year for secondary and tertiary hospitalization.",
+    "description": "World's largest health insurance scheme providing free treatment at empanelled hospitals.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Income Certificate"
+    ],
+    "apply_link": "https://pmjay.gov.in/",
+    "tags": [
+      "health insurance",
+      "hospital",
+      "medical",
+      "family"
+    ]
+  },
+  {
+    "id": 6,
+    "scheme_name": "Stand Up India Scheme",
+    "category": "entrepreneurship",
+    "min_age": 18,
+    "max_age": 60,
+    "income_limit": 5000000,
+    "state": "all",
+    "occupation": [
+      "entrepreneur"
+    ],
+    "benefits": "Bank loans between ₹10 lakh and ₹1 crore for setting up greenfield enterprises.",
+    "description": "Facilitates bank loans to SC/ST and women entrepreneurs for greenfield enterprises.",
+    "required_documents": [
+      "Aadhaar Card",
+      "PAN Card",
+      "Business Plan",
+      "Caste Certificate (SC/ST)",
+      "Bank Statements"
+    ],
+    "apply_link": "https://www.standupmitra.in/",
+    "tags": [
+      "entrepreneur",
+      "SC/ST",
+      "women",
+      "startup",
+      "loan"
+    ]
+  },
+  {
+    "id": 7,
+    "scheme_name": "PM SVANidhi (Street Vendor Loan)",
+    "category": "entrepreneurship",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 300000,
+    "state": "all",
+    "occupation": [
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Collateral-free working capital loan of ₹10,000 initially, extendable to ₹20,000 and ₹50,000.",
+    "description": "Micro-credit facility for street vendors to resume livelihoods affected by COVID-19.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Vending Certificate",
+      "Bank Account"
+    ],
+    "apply_link": "https://pmsvanidhi.mohua.gov.in/",
+    "tags": [
+      "street vendor",
+      "micro loan",
+      "working capital",
+      "urban"
+    ]
+  },
+  {
+    "id": 8,
+    "scheme_name": "Sukanya Samriddhi Yojana",
+    "category": "savings",
+    "min_age": 0,
+    "max_age": 10,
+    "income_limit": 5000000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "others"
+    ],
+    "benefits": "Interest rate of 7.6% per annum with tax benefits under Section 80C. Matures after 21 years.",
+    "description": "Small savings instrument for girl child to meet education and marriage expenses.",
+    "required_documents": [
+      "Birth Certificate (Girl Child)",
+      "Aadhaar Card (Parent)",
+      "PAN Card (Parent)"
+    ],
+    "apply_link": "https://www.india.gov.in/sukanya-samridhi-account",
+    "tags": [
+      "girl child",
+      "savings",
+      "education",
+      "marriage"
+    ]
+  },
+  {
+    "id": 9,
+    "scheme_name": "PM Fasal Bima Yojana",
+    "category": "agriculture",
+    "min_age": 18,
+    "max_age": 80,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "farmer"
+    ],
+    "benefits": "Crop insurance with premium as low as 2% for Kharif crops, 1.5% for Rabi crops.",
+    "description": "Comprehensive crop insurance to provide financial support to farmers suffering crop losses.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Records",
+      "Bank Account",
+      "Sowing Certificate"
+    ],
+    "apply_link": "https://pmfby.gov.in/",
+    "tags": [
+      "farmer",
+      "crop insurance",
+      "natural disaster",
+      "agriculture"
+    ]
+  },
+  {
+    "id": 10,
+    "scheme_name": "Atal Pension Yojana",
+    "category": "pension",
+    "min_age": 18,
+    "max_age": 40,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Guaranteed pension of ₹1,000 to ₹5,000 per month after age 60, with government co-contribution.",
+    "description": "Pension scheme focused on unorganized sector workers providing fixed pension after retirement.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account",
+      "Mobile Number"
+    ],
+    "apply_link": "https://npscra.nsdl.co.in/scheme-details.php",
+    "tags": [
+      "pension",
+      "retirement",
+      "unorganized sector",
+      "savings"
+    ]
+  },
+  {
+    "id": 11,
+    "scheme_name": "PM Ujjwala Yojana",
+    "category": "welfare",
+    "min_age": 18,
+    "max_age": 100,
+    "income_limit": 200000,
+    "state": "all",
+    "occupation": [
+      "farmer",
+      "others"
+    ],
+    "benefits": "Free LPG connection with deposit waiver and first refill free of cost.",
+    "description": "Safeguarding health of women by providing clean cooking fuel LPG connections to BPL households.",
+    "required_documents": [
+      "Aadhaar Card",
+      "BPL Ration Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.pmujjwalayojana.com/",
+    "tags": [
+      "women",
+      "LPG",
+      "clean cooking",
+      "BPL",
+      "health"
+    ]
+  },
+  {
+    "id": 12,
+    "scheme_name": "National Rural Livelihood Mission (NRLM)",
+    "category": "livelihood",
+    "min_age": 18,
+    "max_age": 60,
+    "income_limit": 200000,
+    "state": "all",
+    "occupation": [
+      "farmer",
+      "others"
+    ],
+    "benefits": "Interest subvention on loans, skill training, and community investment funds up to ₹2 lakh.",
+    "description": "Mobilizes rural poor households into Self Help Groups for sustainable livelihoods.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Bank Account",
+      "SHG Membership"
+    ],
+    "apply_link": "https://aajeevika.gov.in/",
+    "tags": [
+      "SHG",
+      "women",
+      "rural",
+      "livelihood",
+      "self help group"
+    ]
+  },
+  {
+    "id": 13,
+    "scheme_name": "PM Kaushal Vikas Yojana (PMKVY)",
+    "category": "skill development",
+    "min_age": 15,
+    "max_age": 45,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "others"
+    ],
+    "benefits": "Free skill training with certification and monetary reward of ₹8,000 post assessment.",
+    "description": "Skill certification scheme to enable youth to take up industry-relevant skill training.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Educational Certificates",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.pmkvyofficial.org/",
+    "tags": [
+      "skill training",
+      "youth",
+      "employment",
+      "certification"
+    ]
+  },
+  {
+    "id": 14,
+    "scheme_name": "Startup India Scheme",
+    "category": "entrepreneurship",
+    "min_age": 21,
+    "max_age": 55,
+    "income_limit": 10000000,
+    "state": "all",
+    "occupation": [
+      "entrepreneur"
+    ],
+    "benefits": "Tax exemption for 3 years, simplified compliance, ₹10,000 crore fund of funds, fast-track patent filing.",
+    "description": "Flagship initiative to build a robust ecosystem for nurturing innovation and startups.",
+    "required_documents": [
+      "Company Registration",
+      "PAN Card",
+      "Aadhaar Card",
+      "Pitch Deck",
+      "DPIIT Recognition"
+    ],
+    "apply_link": "https://www.startupindia.gov.in/",
+    "tags": [
+      "startup",
+      "innovation",
+      "tax exemption",
+      "entrepreneur",
+      "venture capital"
+    ]
+  },
+  {
+    "id": 15,
+    "scheme_name": "e-Shram Portal",
+    "category": "labour",
+    "min_age": 16,
+    "max_age": 59,
+    "income_limit": 200000,
+    "state": "all",
+    "occupation": [
+      "farmer",
+      "others"
+    ],
+    "benefits": "₹2 lakh accident insurance, access to social security schemes, and priority in government schemes.",
+    "description": "National database of unorganized workers to provide social security benefits.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account",
+      "Mobile Number"
+    ],
+    "apply_link": "https://eshram.gov.in/",
+    "tags": [
+      "unorganized worker",
+      "accident insurance",
+      "social security",
+      "labour"
+    ]
+  },
+  {
+    "id": 16,
+    "scheme_name": "Kisan Credit Card (KCC)",
+    "category": "agriculture",
+    "min_age": 18,
+    "max_age": 75,
+    "income_limit": 600000,
+    "state": "all",
+    "occupation": [
+      "farmer"
+    ],
+    "benefits": "Short-term crop loans at concessional interest rate of 4–7%, with credit limit based on land holding.",
+    "description": "Provides adequate and timely credit to farmers for their agricultural operations.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Records",
+      "PAN Card",
+      "Passport Photo"
+    ],
+    "apply_link": "https://www.nabard.org/content.aspx?id=580",
+    "tags": [
+      "farmer",
+      "credit",
+      "crop loan",
+      "agriculture",
+      "interest subsidy"
+    ]
+  },
+  {
+    "id": 17,
+    "scheme_name": "PM Scholarship Scheme (PMSS)",
+    "category": "education",
+    "min_age": 18,
+    "max_age": 25,
+    "income_limit": 600000,
+    "state": "all",
+    "occupation": [
+      "student"
+    ],
+    "benefits": "Scholarship of ₹2,500–₹3,000 per month for wards of ex-servicemen and coast guard personnel.",
+    "description": "Encourages higher technical and professional education for wards of ex-servicemen.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Ex-serviceman Certificate",
+      "Mark Sheets",
+      "Bank Account"
+    ],
+    "apply_link": "https://ksb.gov.in/pm-scholarship-scheme.htm",
+    "tags": [
+      "student",
+      "ex-servicemen",
+      "scholarship",
+      "technical education"
+    ]
+  },
+  {
+    "id": 18,
+    "scheme_name": "Mahatma Gandhi NREGA",
+    "category": "employment",
+    "min_age": 18,
+    "max_age": 100,
+    "income_limit": 200000,
+    "state": "all",
+    "occupation": [
+      "farmer",
+      "others"
+    ],
+    "benefits": "Guaranteed 100 days of wage employment per year at minimum wage (₹220–₹333 per day by state).",
+    "description": "Legal guarantee for 100 days employment in a financial year to rural households.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Job Card",
+      "Bank Account",
+      "Ration Card"
+    ],
+    "apply_link": "https://nrega.nic.in/",
+    "tags": [
+      "employment",
+      "rural",
+      "wage",
+      "daily labour",
+      "MNREGA"
+    ]
+  },
+  {
+    "id": 19,
+    "scheme_name": "Post Matric Scholarship for SC Students",
+    "category": "education",
+    "min_age": 15,
+    "max_age": 30,
+    "income_limit": 250000,
+    "state": "all",
+    "occupation": [
+      "student"
+    ],
+    "benefits": "Scholarship covering full tuition fees, maintenance allowance of ₹380–₹1,200 per month.",
+    "description": "Financial assistance to SC students studying at post-matriculation or post-secondary stage.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Caste Certificate (SC)",
+      "Income Certificate",
+      "Mark Sheets"
+    ],
+    "apply_link": "https://scholarships.gov.in/",
+    "tags": [
+      "SC",
+      "scholarship",
+      "education",
+      "post matric"
+    ]
+  },
+  {
+    "id": 20,
+    "scheme_name": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
+    "category": "skill development",
+    "min_age": 15,
+    "max_age": 35,
+    "income_limit": 200000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "others"
+    ],
+    "benefits": "Free residential training with placement guarantee. Post-placement support of ₹1,500 per month for 2 months.",
+    "description": "Rural youth skill development and placement scheme under Ministry of Rural Development.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Educational Certificates",
+      "BPL Card (if applicable)"
+    ],
+    "apply_link": "https://ddugky.gov.in/",
+    "tags": [
+      "rural youth",
+      "skill training",
+      "placement",
+      "BPL"
+    ]
+  },
+  {
+    "id": 21,
+    "scheme_name": "PM Vaya Vandana Yojana",
+    "category": "pension",
+    "min_age": 60,
+    "max_age": 100,
+    "income_limit": 5000000,
+    "state": "all",
+    "occupation": [
+      "others"
+    ],
+    "benefits": "Guaranteed pension of 7.4% per annum. Purchase price limit ₹15 lakh for maximum pension of ₹9,250 per month.",
+    "description": "Pension cum investment scheme for senior citizens providing regular income.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Age Proof",
+      "Bank Account",
+      "PAN Card"
+    ],
+    "apply_link": "https://licindia.in/Products/Pension-Plans/PM-Vaya-Vandana-Yojana",
+    "tags": [
+      "senior citizen",
+      "pension",
+      "investment",
+      "retirement"
+    ]
+  },
+  {
+    "id": 22,
+    "scheme_name": "Bihar Mukhyamantri Kanya Utthan Yojana",
+    "category": "education",
+    "min_age": 0,
+    "max_age": 25,
+    "income_limit": 200000,
+    "state": "Bihar",
+    "occupation": [
+      "student"
+    ],
+    "benefits": "Financial assistance of ₹54,100 from birth to graduation in multiple installments.",
+    "description": "Incentive scheme for girl children in Bihar from birth to graduation to promote education.",
+    "required_documents": [
+      "Birth Certificate",
+      "Aadhaar Card",
+      "Bank Account",
+      "Educational Certificates"
+    ],
+    "apply_link": "https://medhasoft.bih.nic.in/",
+    "tags": [
+      "girl child",
+      "education",
+      "Bihar",
+      "scholarship"
+    ]
+  },
+  {
+    "id": 23,
+    "scheme_name": "Tamil Nadu Chief Minister's Girl Child Protection Scheme",
+    "category": "welfare",
+    "min_age": 0,
+    "max_age": 20,
+    "income_limit": 72000,
+    "state": "Tamil Nadu",
+    "occupation": [
+      "student",
+      "others"
+    ],
+    "benefits": "Fixed deposit of ₹22,200 in name of girl child, matured to approx ₹1 lakh at age 20.",
+    "description": "Protects rights of girl child and prevents female foeticide in Tamil Nadu.",
+    "required_documents": [
+      "Birth Certificate",
+      "Aadhaar Card (Parent)",
+      "Income Certificate"
+    ],
+    "apply_link": "https://cms.tn.gov.in/",
+    "tags": [
+      "girl child",
+      "Tamil Nadu",
+      "savings",
+      "welfare"
+    ]
+  },
+  {
+    "id": 24,
+    "scheme_name": "Maharashtra Mahatma Jyotirao Phule Jan Arogya Yojana",
+    "category": "health",
+    "min_age": 0,
+    "max_age": 100,
+    "income_limit": 100000,
+    "state": "Maharashtra",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Cashless health coverage up to ₹1.5 lakh per year per family at empanelled hospitals.",
+    "description": "State health insurance scheme for Below Poverty Line families in Maharashtra.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Yellow/Saffron Ration Card",
+      "Residence Proof"
+    ],
+    "apply_link": "https://www.jeevandayee.gov.in/",
+    "tags": [
+      "health insurance",
+      "Maharashtra",
+      "BPL",
+      "hospital"
+    ]
+  },
+  {
+    "id": 25,
+    "scheme_name": "Rajasthan Free Laptop Vitran Yojana",
+    "category": "education",
+    "min_age": 15,
+    "max_age": 20,
+    "income_limit": 100000,
+    "state": "Rajasthan",
+    "occupation": [
+      "student"
+    ],
+    "benefits": "Free laptop worth ₹25,000 to Class 8, 10, and 12 board toppers.",
+    "description": "Free laptop distribution to meritorious students in Rajasthan to promote digital education.",
+    "required_documents": [
+      "Aadhaar Card",
+      "School ID",
+      "Mark Sheets",
+      "Income Certificate"
+    ],
+    "apply_link": "https://rajeduboard.rajasthan.gov.in/",
+    "tags": [
+      "student",
+      "laptop",
+      "Rajasthan",
+      "digital education",
+      "merit"
+    ]
+  },
+  {
+    "id": 26,
+    "scheme_name": "Loading...Agriculture, Rural & Environment",
+    "category": "agriculture",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "farmer"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Loading...Agriculture, Rural & Environment",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?schemeCategory=12&schemeCategoryName=Agriculture%2C%20Rural%20%26%20Environment",
+    "tags": [
+      "agriculture"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 27,
+    "scheme_name": "Loading...Benefits & Social development",
+    "category": "welfare",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Loading...Benefits & Social development",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?schemeCategory=8&schemeCategoryName=Benefits%20%26%20Social%20development",
+    "tags": [
+      "welfare"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 28,
+    "scheme_name": "Loading...Business & Self-employed",
+    "category": "entrepreneurship",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "entrepreneur",
+      "farmer",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Loading...Business & Self-employed",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?schemeCategory=16&schemeCategoryName=Business%20%26%20Self-employed",
+    "tags": [
+      "entrepreneurship"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 29,
+    "scheme_name": "Loading...Citizenship, Visa & Passports",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Loading...Citizenship, Visa & Passports",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?schemeCategory=11&schemeCategoryName=Citizenship%2C%20Visa%20%26%20Passports",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 30,
+    "scheme_name": "Loading...Defence & Foreign affairs",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Loading...Defence & Foreign affairs",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?schemeCategory=17&schemeCategoryName=Defence%20%26%20Foreign%20affairs",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 31,
+    "scheme_name": "Loading...Driving & Transport",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Loading...Driving & Transport",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?schemeCategory=9&schemeCategoryName=Driving%20%26%20Transport",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 32,
+    "scheme_name": "Loading...Education & Learning",
+    "category": "education",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Loading...Education & Learning",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?schemeCategory=1&schemeCategoryName=Education%20%26%20Learning",
+    "tags": [
+      "education"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 33,
+    "scheme_name": "Loading...Governance & Planning",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Loading...Governance & Planning",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?schemeCategory=18&schemeCategoryName=Governance%20%26%20Planning",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 34,
+    "scheme_name": "Loading...Health & Wellness",
+    "category": "health",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Loading...Health & Wellness",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?schemeCategory=5&schemeCategoryName=Health%20%26%20Wellness",
+    "tags": [
+      "health"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 35,
+    "scheme_name": "Loading...Housing & Local services",
+    "category": "housing",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Loading...Housing & Local services",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?schemeCategory=3&schemeCategoryName=Housing%20%26%20Local%20services",
+    "tags": [
+      "housing"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 36,
+    "scheme_name": "Loading...Infrastructure & Industries",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Loading...Infrastructure & Industries",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?schemeCategory=15&schemeCategoryName=Infrastructure%20%26%20Industries",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 37,
+    "scheme_name": "Loading...Jobs",
+    "category": "skill development",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Loading...Jobs",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?schemeCategory=2&schemeCategoryName=Jobs",
+    "tags": [
+      "skill development"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 38,
+    "scheme_name": "Ministry Of Social Justice and Empowerment",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry Of Social Justice and Empowerment",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20Of%20Social%20Justice%20and%20Empowerment\"]",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 39,
+    "scheme_name": "Ministry of Education",
+    "category": "education",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry of Education",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20of%20Education\"]",
+    "tags": [
+      "education"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 40,
+    "scheme_name": "Ministry Of Science And Technology",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry Of Science And Technology",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20Of%20Science%20And%20Technology\"]",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 41,
+    "scheme_name": "Ministry Of Commerce And Industry",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry Of Commerce And Industry",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20Of%20Commerce%20And%20Industry\"]",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 42,
+    "scheme_name": "Ministry Of Agriculture and Farmers Welfare",
+    "category": "agriculture",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "farmer"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry Of Agriculture and Farmers Welfare",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20Of%20Agriculture%20and%20Farmers%20Welfare\"]",
+    "tags": [
+      "agriculture"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 43,
+    "scheme_name": "Ministry Of Micro, Small and Medium Enterprises",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry Of Micro, Small and Medium Enterprises",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20Of%20Micro%2C%20Small%20and%20Medium%20Enterprises\"]",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 44,
+    "scheme_name": "Ministry Of Finance",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry Of Finance",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20Of%20Finance\"]",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 45,
+    "scheme_name": "Ministry Of Culture",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry Of Culture",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20Of%20Culture\"]",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 46,
+    "scheme_name": "Ministry Of Health & Family Welfare",
+    "category": "health",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry Of Health & Family Welfare",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20Of%20Health%20%26%20Family%20Welfare\"]",
+    "tags": [
+      "health"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 47,
+    "scheme_name": "Ministry of Fisheries,Animal Husbandry and Dairying",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry of Fisheries,Animal Husbandry and Dairying",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20of%20Fisheries%2CAnimal%20Husbandry%20and%20Dairying\"]",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 48,
+    "scheme_name": "Ministry Of Textiles",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry Of Textiles",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20Of%20Textiles\"]",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 49,
+    "scheme_name": "Ministry Of Defence",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry Of Defence",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20Of%20Defence\"]",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 50,
+    "scheme_name": "Ministry Of Home Affairs",
+    "category": "housing",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry Of Home Affairs",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20Of%20Home%20Affairs\"]",
+    "tags": [
+      "housing"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 51,
+    "scheme_name": "Ministry Of Minority Affairs",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry Of Minority Affairs",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20Of%20Minority%20Affairs\"]",
+    "tags": [
+      "general"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 52,
+    "scheme_name": "Ministry Of Rural Development",
+    "category": "rural",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "farmer",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Ministry Of Rural Development",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://www.india.gov.in/my-government/schemes/search?pagenumber=1&nodalMinistryName=[\"Ministry%20Of%20Rural%20Development\"]",
+    "tags": [
+      "rural"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "india.gov.in"
+  },
+  {
+    "id": 53,
+    "scheme_name": "Open Government Data Portal India",
+    "category": "general",
+    "min_age": 18,
+    "max_age": 65,
+    "income_limit": 500000,
+    "state": "all",
+    "occupation": [
+      "student",
+      "farmer",
+      "entrepreneur",
+      "others"
+    ],
+    "benefits": "Please visit the official website for complete details.",
+    "description": "Government scheme: Open Government Data Portal India",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "apply_link": "https://data.gov.in/",
+    "tags": [
+      "general",
+      "government",
+      "india"
+    ],
+    "scraped_at": "2026-03-10T16:50:58.074626",
+    "source": "data.gov.in"
+  }
+]
